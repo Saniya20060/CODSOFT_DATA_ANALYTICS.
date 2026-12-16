@@ -1,0 +1,18 @@
+
+RETAIL SALES - EDA FINDINGS REPORT
+
+Total records: 20
+Total revenue: 1,252,500.00
+Total profit: 174,750.00
+
+Highest revenue category: Electronics
+Highest revenue region: West
+Best revenue month: 2026-06
+Highest revenue customer type: New
+
+Possible revenue outliers: 1
+
+Correlation between revenue and profit:
+1.00
+
+This report was generated using Python and Pandas.
